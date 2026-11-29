@@ -3080,7 +3080,7 @@ Distribution (fixed supply, deflationary model):
 
 UnitManager is a smart contract implementing the RewardProtocol and constituting the technical realisation of Axiom 5 (meritocratic fairness).
 
-**Implementation status:** the current version of UnitManager (GybernatyUnitManager) is a working prototype demonstrating the principle of automatic reward distribution based on participant status. The prototype implements four levels (Unit, Dev, LeadDev, ArchDev), a two-level approval system (confirmation by participants one and two levels higher), and restrictions on withdrawal frequency (up to 2 times per month). Integration with G-Plan for activity verification is the next development stage.
+**Implementation status:** the current version of UnitManager (GybernatyUnitManager) is a working prototype demonstrating the principle of automatic reward distribution based on participant status. The prototype implements four levels (Unit, Dev, LeadDev, ArchDev), a two-level approval system (confirmation by participants one and two levels higher; the community promotion rule is in Section 4.6.8), and restrictions on withdrawal frequency (up to 2 times per month). Integration with G-Plan for activity verification is the next development stage.
 
 **Reward payment algorithm:**
 
@@ -3730,6 +3730,26 @@ GyberComputer serves as the computational foundation for AiC (Artificial Intelli
 
 3. **Inference API:** API for AI model inference, distributed across GPU nodes with load balancing. Ecosystem participants invoke AI through a single endpoint; the orchestrator routes requests to the nearest available node
 
+#### 4.5.4. Access to Computation by Status and Transferred Servers
+
+The community's computational resources are allocated with regard to MemberStatus:
+
+```
+Access to AI computation:
+  Unit without a transferred server:  free models only
+                                      (Inference API, Section 4.5.3);
+                                      the call limit per project is
+                                      set by the project lead before
+                                      the agent is launched
+  LeadDev and above:                  community capacity from the
+                                      GyberComputer pool
+  Pool allocation:                    Economic DAO (Section 4.8.5)
+```
+
+**Transferred servers.** A participant may rent a server from a public provider and transfer it to the community together with its access keys; after verification the server joins GyberComputer. For a low-status participant without recommendations (vouching) and without reputation (accepted contributions), a transferred server is the fee for using the platform. A new participant thus has three entry paths: recommendation, reputation, and a contribution of computational resources.
+
+**Trust boundary.** The holder of the provider account retains access to the server's console and recovery mode regardless of the transferred keys, so a transferred server is not considered a trusted node. Transferred servers form a separate pool for workloads without secrets — IPFS pinning, inference of open models, builds — and their results are verified by Proof of Computation and Proof of Storage (Section 4.5.2). Nodes that hold platform keys or the member registry are not placed on transferred servers.
+
 ### 4.6. MacroeconomicDAO: Governance System
 
 MacroeconomicDAO is the central mechanism for realising Axiom 7 (self-governance). It is a transparent system of interaction and decision-making, based on blockchain and verified Solidity smart contracts using the OpenZeppelin library.
@@ -4013,6 +4033,53 @@ Objectives of the mechanism:
   — Aligning governance influence with active
     contribution rather than passive wealth
 ```
+
+#### 4.6.8. Community Factions and the Spartan Rule
+
+Three factions exist within the Gybernaty community:
+
+```
+Community factions:
+
+  1. Community — all participants from Unit to ArchDev.
+     Entry and advancement follow the MemberStatus
+     ladder (promotion rule below).
+     Decides: Social DAO and Code DAO votes.
+
+  2. Core — a closed circle of initiators: the
+     participants who stood at the origins of the
+     community's development vector and of
+     GyberExperiment.
+     Core is not reached by climbing the status ladder.
+     Decides: development strategy; approval of
+     promotions (to Dev — one member alone, to
+     ArchDev — two members; optional powers).
+
+  3. 0x — the sole participant, author of the
+     CyberSocium theory and chief theorist of
+     Gybernaty (Gyber).
+```
+
+**Promotion rule.** Participants grow along the MemberStatus ladder by the vouching of seniors:
+
+```
+MemberStatus promotion rule:
+  → Unit:     a participant taken on for training by a Dev
+  → Dev:      vouching by two Devs and one LeadDev,
+              or by one Core member alone
+  → LeadDev:  vouching by three LeadDevs
+              or confirmation by two ArchDevs
+  → ArchDev:  approval by three ArchDevs,
+              or by two Core members
+```
+
+This rule replaces the two-level approval of the UnitManager prototype (Section 4.2.3, Appendix D.1).
+
+**The Spartan rule.** Any two factions acting together may block a decision of the third. A block stops a decision but does not create a new one. The rule is borrowed from the political order of ancient Sparta, where the division of power among several centres is traditionally credited with more than 700 years of institutional stability.
+
+**Relation to the Core status.** Sections 3.1, 3.6.1 and 4.6.5 describe Core as the sixth MemberStatus level. That level belongs to the members of the Core faction: the status bonus SB(Core) = 1.5 applies to them, but the Core status is not granted by promotion along the ladder and is not determined by a community vote.
+
+**Publicity.** A participant's rank and faction are public (A2): the profile shows the MemberStatus and membership in Core; the participant of the zero faction is labelled "0x".
 
 ### 4.7. Legal Wrapper: Gybernaty DUNA
 
@@ -4317,6 +4384,12 @@ Stage 6 — Full automation (12+ months):
   — Administrator only for: Operating Account,
     compliance, emergency cases
 ```
+
+#### 4.7.9. Registration Condition: the First 100 Members
+
+Registration of Gybernaty DUNA (stages 1–2 of the roadmap) begins once the community has selected its first 100 members. The threshold is set by law: a Wyoming DUNA consists of at least one hundred members, and if membership falls below that threshold the association no longer meets the requirements of a DUNA (W.S. 17-32-102). This gives two invariants: before registration, a public count of selected members up to 100; after registration, a check that membership does not fall below 100.
+
+The procedure for selecting the first 100 members is to be specified; the number of participants grows by the promotion rule of Section 4.6.8. Until DUNA is registered, decisions that the theory assigns to DAO votes are taken under an interim procedure, with each decision publicly recorded; after registration, governance passes to the Governor, the Timelock and the emergency multisig (stage 3 of the roadmap).
 
 ### 4.8. AiC — Gybernaty Artificial Intelligence Department
 
@@ -8326,6 +8399,9 @@ If this succeeds — GyberExperiment will become not simply a successful project
 | **SES** | Socioeconomic Selection — an evolutionary mechanism for selecting projects through market and social feedback, formalized as an evolutionary game | 3.5 |
 | **IPI** | Idea-Project-Implementation model — a formalized project lifecycle: Idea → Project → Implementation → Operation → Legacy | 3.4.2 |
 | **FRP** | Fork Resolution Protocol — a mechanism for resolving disagreements through three phases: discussion → synthesis → separation (fork) | 3.4.5 |
+| **0x** | The sole participant of the zero faction: author of the CyberSocium theory and chief theorist of Gybernaty (Gyber) | 4.6.8 |
+| **Community factions** | The Community (participants from Unit to ArchDev), Core (a closed circle of initiators) and 0x | 4.6.8 |
+| **Spartan rule** | Any two factions acting together may block a decision of the third | 4.6.8 |
 | **SIC** | Social Investment Circle — the set of participants N_SIC ⊆ N_FC interested in the realization of a specific project; forms the financial and resource base of the project | 3.4.1 |
 | **AG** | Active Group — a subset of SIC (AG ⊂ SIC) directly participating in project implementation (developers, managers, researchers) | 3.4.1 |
 | **NFC** | Full Circle of participants in the cyber-social corporation — the entire set of registered participants in the ecosystem | 3.4.1 |
@@ -8508,8 +8584,11 @@ interface IUnitManager {
     /// @notice Promote a participant's status
     /// @param wallet Participant's address
     /// @param newStatus New status
-    /// @dev Requires two-level approval:
-    ///      confirmation by participants 1 and 2 levels above
+    /// @dev Promotion rule — Section 4.6.8:
+    ///      Unit — taken on for training by a Dev;
+    ///      Dev — two Devs and one LeadDev, or one Core;
+    ///      LeadDev — three LeadDevs or two ArchDevs;
+    ///      ArchDev — three ArchDevs or two Core
     function promoteStatus(
         address wallet,
         MemberStatus newStatus
@@ -9324,6 +9403,6 @@ This dependency map is a working tool for developers and researchers within the 
 
 ---
 
-*Version 2.0 — March 2026*
+*Version 2.1 — November 2026*
 *Gybernaty Community*
 *License: Creative Commons Attribution-NonCommercial 4.0 / GPL-v3 (for the code portions)*
