@@ -4389,7 +4389,7 @@ Stage 6 — Full automation (12+ months):
 
 Registration of Gybernaty DUNA (stages 1–2 of the roadmap) begins once the community has selected its first 100 members. The threshold is set by law: a Wyoming DUNA consists of at least one hundred members, and if membership falls below that threshold the association no longer meets the requirements of a DUNA (W.S. 17-32-102). This gives two invariants: before registration, a public count of selected members up to 100; after registration, a check that membership does not fall below 100.
 
-The procedure for selecting the first 100 members is to be specified; the number of participants grows by the promotion rule of Section 4.6.8. Until DUNA is registered, decisions that the theory assigns to DAO votes are taken under an interim procedure, with each decision publicly recorded; after registration, governance passes to the Governor, the Timelock and the emergency multisig (stage 3 of the roadmap).
+The first 100 members are selected by the community through an internal, closed process; this theory does not disclose its procedural detail. The number of participants grows by the promotion rule of Section 4.6.8. Until DUNA is registered, decisions that the theory assigns to DAO votes are taken under an interim procedure, with each decision publicly recorded; after registration, governance passes to the Governor, the Timelock and the emergency multisig (stage 3 of the roadmap).
 
 ### 4.8. AiC — Gybernaty Artificial Intelligence Department
 
