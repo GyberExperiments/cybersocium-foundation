@@ -4051,9 +4051,9 @@ Community factions:
      community and the experiment.
      Members put candidates forward, and a participant
      with enough reputation can stand on their own.
-     A candidate joins Core once the community approves
-     them in a general vote in which at least half of
-     all active voters take part.
+     Core votes on each candidate: at least half of
+     its members must take part, and the majority of
+     votes cast decides.
      Core is not a step on the status ladder.
      Decides: development strategy; approval of
      promotions (to Dev — one member alone, to
@@ -8404,7 +8404,7 @@ If this succeeds — GyberExperiment will become not simply a successful project
 | **IPI** | Idea-Project-Implementation model — a formalized project lifecycle: Idea → Project → Implementation → Operation → Legacy | 3.4.2 |
 | **FRP** | Fork Resolution Protocol — a mechanism for resolving disagreements through three phases: discussion → synthesis → separation (fork) | 3.4.5 |
 | **0x** | The founders: authors of the CyberSocium theory, who started GyberExperiment and the community | 4.6.8 |
-| **Community factions** | The Community (participants from Unit to ArchDev), Core (the governing body; candidates are approved by community vote) and 0x (the founders) | 4.6.8 |
+| **Community factions** | The Community (participants from Unit to ArchDev), Core (the governing body; Core votes in its new members) and 0x (the founders) | 4.6.8 |
 | **Spartan rule** | Any two factions acting together may block a decision of the third | 4.6.8 |
 | **SIC** | Social Investment Circle — the set of participants N_SIC ⊆ N_FC interested in the realization of a specific project; forms the financial and resource base of the project | 3.4.1 |
 | **AG** | Active Group — a subset of SIC (AG ⊂ SIC) directly participating in project implementation (developers, managers, researchers) | 3.4.1 |
