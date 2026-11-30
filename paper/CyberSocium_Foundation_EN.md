@@ -4046,18 +4046,22 @@ Community factions:
      ladder (promotion rule below).
      Decides: Social DAO and Code DAO votes.
 
-  2. Core — a closed circle of initiators: the
-     participants who stood at the origins of the
-     community's development vector and of
-     GyberExperiment.
-     Core is not reached by climbing the status ladder.
+  2. Core — the community's governing body, a senate
+     of the participants who do the most for the
+     community and the experiment.
+     Members put candidates forward, and a participant
+     with enough reputation can stand on their own.
+     A candidate joins Core once the community approves
+     them in a general vote in which at least half of
+     all active voters take part.
+     Core is not a step on the status ladder.
      Decides: development strategy; approval of
      promotions (to Dev — one member alone, to
      ArchDev — two members; optional powers).
 
-  3. 0x — the sole participant, author of the
-     CyberSocium theory and chief theorist of
-     Gybernaty (Gyber).
+  3. 0x — the founders: the authors of the CyberSocium
+     theory, who set the community's course and
+     started GyberExperiment.
 ```
 
 **Promotion rule.** Participants grow along the MemberStatus ladder by the vouching of seniors:
@@ -8399,8 +8403,8 @@ If this succeeds — GyberExperiment will become not simply a successful project
 | **SES** | Socioeconomic Selection — an evolutionary mechanism for selecting projects through market and social feedback, formalized as an evolutionary game | 3.5 |
 | **IPI** | Idea-Project-Implementation model — a formalized project lifecycle: Idea → Project → Implementation → Operation → Legacy | 3.4.2 |
 | **FRP** | Fork Resolution Protocol — a mechanism for resolving disagreements through three phases: discussion → synthesis → separation (fork) | 3.4.5 |
-| **0x** | The sole participant of the zero faction: author of the CyberSocium theory and chief theorist of Gybernaty (Gyber) | 4.6.8 |
-| **Community factions** | The Community (participants from Unit to ArchDev), Core (a closed circle of initiators) and 0x | 4.6.8 |
+| **0x** | The founders: authors of the CyberSocium theory, who started GyberExperiment and the community | 4.6.8 |
+| **Community factions** | The Community (participants from Unit to ArchDev), Core (the governing body; candidates are approved by community vote) and 0x (the founders) | 4.6.8 |
 | **Spartan rule** | Any two factions acting together may block a decision of the third | 4.6.8 |
 | **SIC** | Social Investment Circle — the set of participants N_SIC ⊆ N_FC interested in the realization of a specific project; forms the financial and resource base of the project | 3.4.1 |
 | **AG** | Active Group — a subset of SIC (AG ⊂ SIC) directly participating in project implementation (developers, managers, researchers) | 3.4.1 |
