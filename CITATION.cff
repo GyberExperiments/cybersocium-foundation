@@ -5,8 +5,8 @@ type: article
 authors:
   - name: "Gybernaty Research Collective"
     website: "https://gyber.org"
-version: "2.0"
-date-released: "2026-03-02"
+version: "2.1"
+date-released: "2026-11-29"
 url: "https://github.com/GyberExperiments/cybersocium-foundation"
 repository-code: "https://github.com/GyberExperiments/cybersocium-foundation"
 license:

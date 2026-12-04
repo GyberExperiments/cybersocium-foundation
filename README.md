@@ -2,7 +2,7 @@
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Version](https://img.shields.io/badge/version-2.0-green.svg)](paper/)
+[![Version](https://img.shields.io/badge/version-2.1-green.svg)](paper/)
 [![DOI](https://img.shields.io/badge/DOI-pending-yellow.svg)](#citation)
 
 ## Overview
@@ -74,7 +74,7 @@ If you use this work in your research, please cite:
                and the Architecture of a Decentralised Socio-Economic Form},
   author    = {{Gybernaty Research Collective}},
   year      = {2026},
-  version   = {2.0},
+  version   = {2.1},
   url       = {https://github.com/GyberExperiments/cybersocium-foundation},
   note      = {Foundational article and technical specification of GyberExperiment}
 }
@@ -111,5 +111,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ---
 
-*Version 2.0 — March 2026*
+**Changes in 2.1 (November 2026):** §4.5.4 access to computation by status and transferred servers; §4.6.8 community factions, the promotion rule and the Spartan rule; §4.7.9 the DUNA registration condition (the first 100 members); new glossary entries. The Markdown files are version 2.1; the PDF files are still version 2.0.
+
+*Version 2.1 — November 2026*
 *Gybernaty Research Collective*
