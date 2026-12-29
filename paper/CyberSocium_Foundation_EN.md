@@ -6,7 +6,7 @@
 
 ---
 
-**Version:** 2.0
+**Version:** 2.1
 **License:** Creative Commons Attribution-NonCommercial 4.0 International / GPL-v3 (code sections)
 **Authorship:** Gybernaty Research Collective
 **Date:** 2026
