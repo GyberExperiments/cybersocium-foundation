@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "CyberSocium: Theoretical Foundations of Cybersocial Economics and the Architecture of a Decentralised Socio-Economic Form"
-type: article
 authors:
   - name: "Gybernaty Research Collective"
     website: "https://gyber.org"
@@ -26,11 +25,15 @@ keywords:
   - DUNA
   - complex adaptive systems
 abstract: >-
-  This paper establishes the theoretical foundation of Cybersocial Economics,
-  a new interdisciplinary field synthesising institutional economics, mechanism
-  design, cybernetics, and cryptoeconomics. It introduces the CyberSocial
-  Corporation (CSC) as a formally defined six-tuple providing a rigorous
-  framework for self-governing digital economic communities. The paper presents
-  eight axioms, four formal mechanisms (PMIP, SES, IPI, FRP), a four-class DAO
-  taxonomy, and the technical architecture of GyberExperiment as the first
-  empirical realisation.
+  The paper proposes a model for funding and governing shared projects.
+  It examines how contributions change with group size, how communities
+  vote and how they resolve disagreements. Section 10.3 describes the
+  empirical tests and parameter estimates still needed.
+preferred-citation:
+  type: article
+  title: "CyberSocium: Theoretical Foundations of Cybersocial Economics and the Architecture of a Decentralised Socio-Economic Form"
+  authors:
+    - name: "Gybernaty Research Collective"
+  year: 2026
+  version: "2.1"
+  url: "https://github.com/GyberExperiments/cybersocium-foundation"
