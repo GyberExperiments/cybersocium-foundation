@@ -1,0 +1,95 @@
+/* Print style for the PDF editions. Used by build-pdf.sh with WeasyPrint. */
+
+@page {
+  size: A4;
+  margin: 24mm 20mm 22mm;
+  font: 7.5pt "Noto Sans", sans-serif;
+  color: #5b6670;
+  @top-left { content: "CyberSocium"; }
+  @top-right { content: string(chapter); }
+  @bottom-center { content: counter(page); }
+}
+@page :first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+@page wide {
+  size: A4 landscape;
+  margin: 18mm 15mm;
+}
+
+html { font: 10pt/1.5 "Noto Serif", "Noto Sans Math", serif; color: #1a1f24; hyphens: auto; }
+body { margin: 0; }
+p, ul, ol { margin: 0 0 2.6mm; orphans: 2; widows: 2; }
+ul, ol { padding-left: 6mm; }
+li { margin-bottom: 1mm; }
+li > p { margin-bottom: 1mm; }
+a { color: #0b5a7a; text-decoration: none; }
+blockquote { margin: 0 0 3mm; padding-left: 4mm; border-left: 0.6mm solid #c3cdd4; }
+
+h1, h2, h3, h4, h5 {
+  font-family: "Noto Sans", "Noto Sans Math", sans-serif;
+  line-height: 1.25;
+  color: #0c3547;
+  hyphens: none;
+  break-after: avoid;
+  break-inside: avoid;
+}
+h1 { font-size: 23pt; margin: 0 0 6mm; bookmark-level: 1; }
+h2 { font-size: 18pt; margin: 0 0 7mm; break-before: page; bookmark-level: 1; bookmark-state: closed; }
+h2 { string-set: chapter content(); }
+h3 { font-size: 13.5pt; margin: 8mm 0 3mm; bookmark-level: 2; bookmark-state: closed; }
+h4 { font-size: 11pt; margin: 6mm 0 2.4mm; bookmark-level: 3; }
+
+/* Title page */
+.cover { padding-top: 48mm; text-align: left; }
+.cover h1 { font-size: 25pt; }
+.cover h2 { font-size: 14pt; font-weight: 400; break-before: auto; margin-bottom: 22mm; string-set: none; }
+.cover .details { border-top: 0.3mm solid #0c3547; padding-top: 6mm; font-family: "Noto Sans", sans-serif; line-height: 1.8; }
+
+/* Contents */
+.contents { font-family: "Noto Sans", sans-serif; font-size: 9pt; line-height: 1.35; hyphens: none; }
+.contents ul { list-style: none; margin: 0.8mm 0 2mm; padding-left: 5mm; }
+.contents li { margin-bottom: 0.6mm; }
+.contents > ol > li { font-weight: 700; margin-bottom: 1.6mm; }
+.contents ul li { font-weight: 400; }
+.contents a { color: inherit; }
+.contents a::after { content: leader(". ") target-counter(attr(href), page); font-weight: 400; color: #5b6670; }
+
+/* Code, formulas and text diagrams */
+code, pre { font-family: "Noto Sans Mono", "Noto Sans Math", monospace; hyphens: none; }
+.symbol { font-family: "Noto Sans Math"; }
+code { font-size: 0.88em; overflow-wrap: anywhere; }
+pre {
+  font-size: 8pt;
+  line-height: 1.38;
+  margin: 0 0 3.6mm;
+  padding: 2.4mm 3mm;
+  background: #f4f6f7;
+  border-left: 0.6mm solid #8fb3c2;
+  box-decoration-break: clone;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+pre code { font-size: inherit; }
+pre.whole { break-inside: avoid; }
+pre.art { white-space: pre; line-height: 1.25; }
+pre.wide { font-size: 6.6pt; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin: 0 0 4mm; font: 8.4pt/1.35 "Noto Sans", "Noto Sans Math", sans-serif; }
+th, td { padding: 1.3mm 2mm; text-align: left; vertical-align: top; border-bottom: 0.2mm solid #c3cdd4; overflow-wrap: break-word; }
+th { color: #0c3547; border-bottom: 0.4mm solid #0c3547; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+p:has(+ table) { break-after: avoid; }
+
+/* Diagrams */
+.diagram { break-inside: avoid; margin: 3mm 0 5mm; text-align: center; }
+.diagram img { max-width: 100%; max-height: 212mm; }
+.diagram .caption { margin-top: 2mm; font: 8.4pt "Noto Sans", sans-serif; }
+.dao_governance_flow img { max-height: 228mm; }
+.evolution_timeline img { max-height: 165mm; }
+.aic_integration, .aic_infrastructure_layer { page: wide; break-before: page; break-after: page; }
+.aic_integration img, .aic_infrastructure_layer img { width: 267mm; max-height: 155mm; }
