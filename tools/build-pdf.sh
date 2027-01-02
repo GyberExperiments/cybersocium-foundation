@@ -38,7 +38,8 @@ for lang; do
     --template "$root/tools/paper.html" --lua-filter "$root/tools/paper.lua" --metadata lang="${lang,,}" \
     --syntax-highlighting=none --wrap=none --output "$work/$lang.html" "$source"
 
-  "$weasyprint" --quiet --base-url "$root/" --stylesheet "$root/tools/paper.css" --custom-metadata \
+  # Tags let screen readers follow the headings, lists and tables.
+  "$weasyprint" --quiet --pdf-tags --base-url "$root/" --stylesheet "$root/tools/paper.css" --custom-metadata \
     "$work/$lang.html" "$work/$lang.pdf"
   mv "$work/$lang.pdf" "$target"
   echo "$target"
