@@ -4,8 +4,8 @@ title: "CyberSocium: Theoretical Foundations of Cybersocial Economics and the Ar
 authors:
   - name: "Gybernaty Research Collective"
     website: "https://gyber.org"
-version: "2.1"
-date-released: "2026-11-29"
+version: "2.2"
+date-released: "2027-01-02"
 url: "https://github.com/GyberExperiments/cybersocium-foundation"
 repository-code: "https://github.com/GyberExperiments/cybersocium-foundation"
 license:
@@ -34,6 +34,6 @@ preferred-citation:
   title: "CyberSocium: Theoretical Foundations of Cybersocial Economics and the Architecture of a Decentralised Socio-Economic Form"
   authors:
     - name: "Gybernaty Research Collective"
-  year: 2026
-  version: "2.1"
+  year: 2027
+  version: "2.2"
   url: "https://github.com/GyberExperiments/cybersocium-foundation"

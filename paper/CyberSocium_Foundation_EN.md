@@ -6,10 +6,10 @@
 
 ---
 
-**Version:** 2.1
+**Version:** 2.2
 **License:** Creative Commons Attribution-NonCommercial 4.0 International / GPL-v3 (code sections)
 **Authorship:** Gybernaty Research Collective
-**Date:** 2026
+**Date:** 2 January 2027
 **Classification:** Interdisciplinary research — political economy, distributed systems, institutional design, cryptoeconomics, social theory
 
 ---
@@ -329,7 +329,7 @@ To prevent misplaced expectations and to ensure the correct interpretation of re
 - *Regulators and legal professionals* — for the assessment of the legal architecture and compliance model;
 - *Critics and opponents* — for constructive critique; the existence of formalised hypotheses and falsification criteria makes criticism productive.
 
-**Versioning.** This document follows the principle of a living document: it will be updated as empirical data from GyberExperiment are received. Each version is recorded in Git with a complete history of changes. Current version: 2.0 (March 2026). Next planned version: 2.1 (following the completion of Phase I and the receipt of initial empirical data, estimated Q4 2026).
+**Versioning.** This document follows the principle of a living document: it will be updated as empirical data from GyberExperiment are received. Each version is recorded in Git with a complete history of changes. Current version: 2.2 (January 2027). The next version is planned following the completion of Phase I and the receipt of initial empirical data.
 
 ---
 ## 2. Literature Review and Interdisciplinary Context
@@ -1101,7 +1101,7 @@ Resilience to        | Depends on      | Depends on      | Antifragility
 crises               | management      | token market    | (Theorem 3)
 ```
 
-> 📊 **Professional diagram:** [Open SVG](diagrams/conceptual/organizational_forms_comparison.svg)
+> 📊 **Professional diagram:** [Open SVG](../assets/diagrams/conceptual/organizational_forms_comparison.svg)
 
 *Table 3.1: Comparative analysis of three organizational forms across seven key characteristics. The CSC (CyberSocial Corporation) differs qualitatively from traditional corporations and existing DAOs along all dimensions, particularly in ownership (all participants vs shareholders/tokenholders), governance (verified activity vs capital), success criteria (Social Relevance vs profit/TVL), and resilience to crises (Antifragility vs dependence on management/market).*
 
@@ -1568,6 +1568,7 @@ Any system of collective decision-making confronts the problem of internal disag
 Precise determination of C(p) is difficult in the early stages of a project. An underestimate leads to underfunding; an overestimate leads to inefficient resource allocation and an artificially inflated TSR.
 
 Solution: iterative cost estimation model — the initial estimate is formulated by the idea's author at the Discussion stage; at the Formation stage the estimate is revised with the participation of AG and CG (if engaged); the final fixation of C(p) occurs upon transition to Accumulation, when the project's internal tokens are issued. In addition, the modular structure of the project allows large projects to be decomposed into independent subprojects, which has demonstrated both potential and risks;
+```
   MolochDAO (2019), Compound Governance (2020),
   Gitcoin (2019), Nouns DAO (2021), ConstitutionDAO (2021).
 
@@ -1772,7 +1773,7 @@ Phase 5 — Declaration: Cybersocial Economics (emerging):
   realization.
 ```
 
-> 📊 **Professional diagram:** [Open SVG](diagrams/conceptual/evolution_timeline.svg)
+> 📊 **Professional diagram:** [Open SVG](../assets/diagrams/conceptual/evolution_timeline.svg)
 
 *Figure 3.1: Structural analogy between the Industrial Revolution (18th–19th centuries) and Cybersocialization (21st century). Every technological revolution creates new organizational forms (factory/CSC), economic units (joint-stock company/CyberSocial Corporation), coordination mechanisms (stock exchange/MacroeconomicDAO), social forces (working class/digital intelligentsia), and requires new institutional infrastructure (legislation, theory, philosophy).*
 
@@ -2126,7 +2127,7 @@ where:
             LeadDev: 1,000,000,000 Gbr
             ArchDev: 10,000,000,000 Gbr
             Core:    determined by the community
-    ```
+```
 
 #### 3.6.2. Emergent Properties
 
@@ -2725,7 +2726,7 @@ This is an inversion of the traditional economic logic: not "there is capital �
 
 Sections 1–3 established the theoretical foundation: they defined the problem, formulated the axioms, introduced the formal models CSC, PMIP, SES, FRP, described CyberSocium as a complex adaptive system, and articulated the concept of cyber-social industry. The present section translates theory into architecture — describing how each theoretical construct is realised technically within the GyberExperiment framework.
 
-![Correspondence of theory and implementation](diagrams/architecture/theory_implementation_map.svg)
+![Correspondence of theory and implementation](../assets/diagrams/architecture/theory_implementation_map.svg)
 
 *Figure 4.2: Correspondence cartography between the theoretical concepts of CyberSocium (left column) and their technical realisation in GyberExperiment (right column). Each axiom (A1–A7), mechanism (PMIP, SES, IPI), and system component (GBR, Agents, Resources) has an explicit technical embodiment in the architecture.*
 
@@ -2775,7 +2776,7 @@ Sections 1–3 established the theoretical foundation: they defined the problem,
         └──────────────────────────────┘
 ```
 
-> 📊 **Professional version:** [Open SVG](diagrams/architecture/system_architecture.svg)
+> 📊 **Professional version:** [Open SVG](../assets/diagrams/architecture/system_architecture.svg)
 
 *Figure 4.1: Complete architecture of the GyberExperiment ecosystem, showing four layers: (1) Governance Layer (MacroeconomicDAO with four DAO classes), (2) Trust Layer (GyberNet Blockchain), (3) Application Layer (DSP, GyberComputer, GBR tokenomics), and (4) Data Layer (IPFS with community pinning nodes).*
 
@@ -3860,7 +3861,7 @@ MacroeconomicDAO unites four classes of decentralised organisations, each respon
 └──────────────────────────────────────────────────────────────┘
 ```
 
-> 📊 **Professional version:** [Open SVG](diagrams/process/dao_governance_flow.svg)
+> 📊 **Professional version:** [Open SVG](../assets/diagrams/process/dao_governance_flow.svg)
 
 *Figure 4.3: Structure of MacroeconomicDAO, uniting four classes of decentralised autonomous organisations: Social DAO (community social life), Code DAO (technical infrastructure and codebase), Commerce DAO (commercial projects and crowd-investing), Economic DAO (systemic economic decisions and treasury management). MacroeconomicDAO functions as the meta-level of coordination among the classes.*
 
@@ -4136,7 +4137,7 @@ Rationale:
 
 #### 4.7.2. Control Architecture: Community → DUNA → Real World
 
-        ```
+```
         Principle of Absolute Control:
 
           Gybernaty Community (GBR holders)
@@ -4447,7 +4448,7 @@ Position of AiC in the CyberSocium architecture:
                     └─────────────────────────────────┘
 ```
 
-> 📊 **Professional version:** [Open SVG](diagrams/architecture/aic_integration.svg)
+> 📊 **Professional version:** [Open SVG](../assets/diagrams/architecture/aic_integration.svg)
 
 *Figure 4.4: Position of AiC Department in the CyberSocium architecture. AiC functions as a horizontal AI infrastructure layer permeating all components of the ecosystem: DSP (recommendations, moderation, NLP, search, translation), G-Plan (automatic activity verification, task evaluation, distribution), MacroeconomicDAO (proposal analysis, forecasting), GyberComputer (model training, inference, distributed computing). AI products reach the open market via Commerce DAO.*
 
@@ -4825,6 +4826,7 @@ Funding sources:
 
 *Table 4.1: Distribution of revenues from AiC projects. All revenues pass through the AiC/GBR liquidity pool, providing a direct link between AiC's success and the value of the GBR ecosystem — realisation of Loop 2 (liquidity).*
 
+```
   Key mechanism: all revenues pass
   through the AiC/GBR liquidity pool, which
   provides a direct link between AiC's success
@@ -4977,7 +4979,7 @@ Architectural position of AiC in the ecosystem:
   └──────────────────────────────────────────────────┘
 ```
 
-> 📊 **Professional version:** [Open SVG](diagrams/architecture/aic_infrastructure_layer.svg)
+> 📊 **Professional version:** [Open SVG](../assets/diagrams/architecture/aic_infrastructure_layer.svg)
 
 *Figure 4.5: Architectural position of AiC in the ecosystem as a horizontal layer permeating all levels. Top level — applications (DSP, G-Plan, GyberNet, Commerce projects), middle level — AiC with six types of AI agents (AI analyst for SES and E1, AI coordinator for PMIP, AI assistant for IPI and FRP, AI auditor for Code DAO, AI monitor for Economic DAO, AI knowledge base for experience accumulation E6), bottom level — blockchain (Governor, UnitManager, tokens, LP pools). Each component of the top level accesses AI services through a standardised API.*
 
@@ -9256,16 +9258,13 @@ The following is a complete list of the mathematical notations used throughout t
 
 | Figure | Title | File | Section |
 |---|---|---|---|
-| 3.1 | Comparison of organizational forms (Corporation / DAO / CSC) | `diagrams/conceptual/organizational_forms_comparison.svg` | 3.2 |
-| 3.2 | Feedback loops in CyberSocium | `diagrams/conceptual/cybersocium_feedback_loops.svg` | 3.6.3 |
-| 3.3 | Space of organizational forms Ω | `diagrams/conceptual/organizational_space.svg` | 3.3 |
-| 4.1 | Full architecture of the GyberExperiment ecosystem | `diagrams/architecture/system_architecture.svg` | 4.1 |
-| 4.2 | Mapping of theory → implementation correspondences | `diagrams/architecture/theory_implementation_map.svg` | 4.1 |
-| 4.3 | GBR emission schedule | `diagrams/architecture/gbr_emission_schedule.svg` | 4.2 |
-| 4.4 | Decision-making process in MacroeconomicDAO | `diagrams/process/dao_decision_flow.svg` | 4.6.2 |
-| 4.5 | GyberNet architecture (5 layers) | `diagrams/architecture/gybernet_architecture.svg` | 4.4.3, 6.2.1 |
-| 5.1 | Four-class DAO taxonomy | `diagrams/conceptual/dao_taxonomy.svg` | 5 |
-| 6.1 | Five ecosystem modules (DSP Client, GPROD, CONTRACTS, Supabase, DDP) | `diagrams/architecture/five_modules.svg` | 6.7.1 |
+| Table 3.1 | Forms of organization: Corporation, DAO and CSC | `assets/diagrams/conceptual/organizational_forms_comparison.svg` | 3.2 |
+| 3.1 | The Industrial Revolution and cybersocialization | `assets/diagrams/conceptual/evolution_timeline.svg` | 3.5.3 |
+| 4.1 | Full architecture of the GyberExperiment ecosystem | `assets/diagrams/architecture/system_architecture.svg` | 4.1 |
+| 4.2 | Correspondence of theory and implementation | `assets/diagrams/architecture/theory_implementation_map.svg` | 4.1 |
+| 4.3 | MacroeconomicDAO: the path of a proposal | `assets/diagrams/process/dao_governance_flow.svg` | 4.6.3 |
+| 4.4 | AiC among the other parts of the ecosystem | `assets/diagrams/architecture/aic_integration.svg` | 4.8.1 |
+| 4.5 | AiC as an infrastructure layer | `assets/diagrams/architecture/aic_infrastructure_layer.svg` | 4.8.9 |
 
 ### Appendix I. Timeline of Key Events
 
@@ -9407,6 +9406,6 @@ This dependency map is a working tool for developers and researchers within the 
 
 ---
 
-*Version 2.1 — November 2026*
+*Version 2.2 — 2 January 2027*
 *Gybernaty Community*
 *License: Creative Commons Attribution-NonCommercial 4.0 / GPL-v3 (for the code portions)*
