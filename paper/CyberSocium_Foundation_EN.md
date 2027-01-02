@@ -4049,7 +4049,7 @@ Community factions:
   2. Core — the community's governing body, a senate
      of the participants who do the most for the
      community and the experiment.
-     Members put candidates forward, and a participant
+     Participants put candidates forward, and a participant
      with enough reputation can stand on their own.
      Core votes on each candidate: at least half of
      its members must take part, and the majority of
@@ -4083,7 +4083,7 @@ This rule replaces the two-level approval of the UnitManager prototype (Section 
 
 **Relation to the Core status.** Sections 3.1, 3.6.1 and 4.6.5 describe Core as the sixth MemberStatus level. That level belongs to the members of the Core faction: the status bonus SB(Core) = 1.5 applies to them, but the Core status is not granted by promotion along the ladder and is not determined by a community vote.
 
-**Publicity.** A participant's rank and faction are public (A2): the profile shows the MemberStatus and membership in Core; the participant of the zero faction is labelled "0x".
+**Publicity.** A participant's rank and faction are public (A2): the profile shows the MemberStatus and membership in Core; members of the 0x faction are labelled "0x".
 
 ### 4.7. Legal Wrapper: Gybernaty DUNA
 
