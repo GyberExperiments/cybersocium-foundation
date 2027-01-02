@@ -16,3 +16,5 @@ Each diagram comes as Mermaid source (`.mmd`), SVG and PNG. They illustrate the 
 | AI infrastructure | The infrastructure under the AI services | [SVG](architecture/aic_infrastructure_layer.svg) · [PNG](architecture/aic_infrastructure_layer.png) · [source](architecture/aic_infrastructure_layer.mmd) |
 
 To change a diagram, edit its `.mmd` file and export it again, for example with [Mermaid Live Editor](https://mermaid.live).
+
+The PDF editions use the copies in `print/`, drawn from the same sources by `tools/render-diagrams.py` in a layout that fits a page. Run it after changing one of those diagrams.
