@@ -25,21 +25,18 @@ for lang; do
   [[ -n $version ]] || { echo "No version in $source" >&2; exit 1; }
   target=$root/paper/CyberSocium_Foundation_${lang}_v$version.pdf
 
-  # The source misses a few code fences and indents two others, which turns whole sections inside out.
-  # Add them where the text is not already inside a block, so the script keeps working once the source is fixed.
+  # One missing fence turns every later code block inside out, and pandoc does not complain.
   awk '
-    /^ +```$/ { sub(/^ +/, "") }
-    /^  (MolochDAO \(2019\)|Key mechanism: all revenues|Ключевой механизм: все доходы)/ && !open { print "```"; open = 1 }
-    /^\*\*Распределение доходов:\*\*/ && open { print "```\n"; open = 0 }
+    /^ *```/ && !/^```/ { print FILENAME ":" FNR ": indented code fence" > "/dev/stderr"; bad = 1 }
     /^```/ { open = !open }
-    { print }
-    END { if (open) { print "Unclosed code block" > "/dev/stderr"; exit 1 } }
-  ' "$source" > "$work/$lang.md"
+    open && /^#+ [0-9]+\./ { print FILENAME ":" FNR ": heading inside a code block" > "/dev/stderr"; bad = 1 }
+    END { if (open) print FILENAME ": unclosed code block" > "/dev/stderr"; exit bad || open }
+  ' "$source"
 
   # Dollar signs, tildes and colons are plain text in this paper, not math, strikeout or emoji.
   "$pandoc" --from gfm-tex_math_dollars-tex_math_gfm-strikeout-emoji-yaml_metadata_block --to html5 \
     --template "$root/tools/paper.html" --lua-filter "$root/tools/paper.lua" --metadata lang="${lang,,}" \
-    --syntax-highlighting=none --wrap=none --output "$work/$lang.html" "$work/$lang.md"
+    --syntax-highlighting=none --wrap=none --output "$work/$lang.html" "$source"
 
   "$weasyprint" --quiet --base-url "$root/" --stylesheet "$root/tools/paper.css" --custom-metadata \
     "$work/$lang.html" "$work/$lang.pdf"

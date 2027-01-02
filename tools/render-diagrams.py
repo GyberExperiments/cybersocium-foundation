@@ -42,6 +42,10 @@ LAYOUT = {
         "AppInt": "SocialAPI GovAPI SDK", "Service": "TextGen ImgClass Predict Planning",
         "Core": "Registry Ingest GPUPool AuthZ", "External": "Blockchain IPFS Oracle"}),
     "process/dao_governance_flow": (None, 18, []),
+    # Not in the PDF: the README and the diagram index link these.
+    "process/dao_governance_flow_simple": (None, 16, []),
+    "process/fork_resolution": (None, 16, []),
+    "process/unitmanager_rewards": (None, 16, []),
 }
 CONFIG = {
     "startOnLoad": False,

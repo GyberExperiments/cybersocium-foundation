@@ -54,9 +54,10 @@ end
 local function diagram_in(block)
   local path, caption
   block:walk {
-    Link = function(link) if link.target:match('^diagrams/.*%.svg$') then path = link.target end end,
+    Link = function(link) path = link.target:match('^%.%./assets/(diagrams/.*%.svg)$') or path end,
     Image = function(image)
-      if image.src:match('^diagrams/.*%.svg$') then path, caption = image.src, text(image.caption) end
+      local file = image.src:match('^%.%./assets/(diagrams/.*%.svg)$')
+      if file then path, caption = file, text(image.caption) end
     end,
   }
   return path, caption
